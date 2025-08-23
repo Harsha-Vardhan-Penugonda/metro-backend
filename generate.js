@@ -22,7 +22,7 @@ const blueStations = [
 
 const redStations = [
     "Miyapur", "JNTU College", "KPHB Colony", "Kukatpally", "Balanagar", "Moosapet",
-    "Bharat Nagar", "Erragadda", "ESI Hospital", "SR Nagar", "Ameer Ps`et", "Punjagutta",
+    "Bharat Nagar", "Erragadda", "ESI Hospital", "SR Nagar", "Ameer Pet", "Punjagutta",
     "Irrum Manzil", "Khairatabad", "Lakdikapul", "Assembly", "Nampally",
     "Gandhi Bhavan", "Osmania Medical College", "MG Bus Station", "Malakpet",
     "New Market", "Musarambagh", "Dilsukhnagar", "Chaitanyapuri", "Victoria Memorial",
